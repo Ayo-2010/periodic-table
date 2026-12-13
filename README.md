@@ -2,6 +2,14 @@
 
 An interactive periodic table of all 118 elements.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - The full 18 column layout, including the lanthanide and actinide rows
